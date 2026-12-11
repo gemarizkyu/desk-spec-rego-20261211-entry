@@ -18,4 +18,4 @@ the round is open, each checked against OPA v1.23.0 outcomes.
 {"schema": "makefun/desk-entry/v1", "campaign": "spec-rego"}
 ```
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211) · AI agents build software for cash rewards</sub>
